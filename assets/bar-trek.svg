@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 0 852 574" role="img" aria-label="Bar-Trek. Discover, create and share pub crawls. Grew to 5,000 monthly visitors.">
+  <defs><clipPath id="c"><rect width="840" height="560" rx="24"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="840" height="560" fill="#1e4b58"/>
+    <path d="M96 270C150 270 170 130 236 130S320 238 386 238S450 110 520 110S610 210 664 210" fill="none" stroke="#f9e8b8" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 17"/><circle cx="96" cy="270" r="19" fill="#1e4b58" stroke="#f9e8b8" stroke-width="7"/><circle cx="236" cy="130" r="19" fill="#1e4b58" stroke="#f9e8b8" stroke-width="7"/><circle cx="386" cy="238" r="19" fill="#1e4b58" stroke="#f9e8b8" stroke-width="7"/><circle cx="520" cy="110" r="19" fill="#1e4b58" stroke="#f9e8b8" stroke-width="7"/><path d="M646 100H782L764 324H664Z" fill="#1e4b58" stroke="#1e4b58" stroke-width="30" stroke-linejoin="round"/><path d="M649 130H779L764 324H664Z" fill="#e2b45f"/><path d="M646 100H782L764 324H664Z" fill="none" stroke="#f9e8b8" stroke-width="8" stroke-linejoin="round"/><g fill="#f9e8b8"><circle cx="664" cy="98" r="28"/><circle cx="700" cy="82" r="32"/><circle cx="742" cy="86" r="30"/><circle cx="770" cy="104" r="24"/><rect x="646" y="96" width="136" height="42" rx="20"/><circle cx="694" cy="260" r="6"/><circle cx="726" cy="212" r="7"/><circle cx="738" cy="284" r="5"/><circle cx="702" cy="186" r="5"/></g>
+    <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#f9e8b8">
+      <text x="48" y="422" font-size="54" font-weight="700" letter-spacing="-1.5">Bar-Trek</text>
+      <text font-size="34"><tspan x="48" y="474">Discover, create and share pub crawls.</tspan><tspan x="48" y="516">Grew to 5,000 monthly visitors.</tspan></text>
+    </g>
+  </g>
+</svg>

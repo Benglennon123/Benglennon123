@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 0 852 574" role="img" aria-label="tandem. A native Mac browser you share with your coding agents. Rust and Chromium.">
+  <defs><clipPath id="c"><rect width="840" height="560" rx="24"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="840" height="560" fill="#f4f1ea"/>
+    <path fill="#22201c" fill-rule="evenodd" d="M210 196a127 127 0 1 0 254 0a127 127 0 1 0-254 0ZM376 196a127 127 0 1 0 254 0a127 127 0 1 0-254 0ZM403 196a100 100 0 1 0 200 0a100 100 0 1 0-200 0Z"/>
+    <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#22201c">
+      <text x="48" y="422" font-size="54" font-weight="700" letter-spacing="-1.5">tandem</text>
+      <text font-size="34"><tspan x="48" y="474">A native Mac browser you share with</tspan><tspan x="48" y="516">your coding agents. Rust and Chromium.</tspan></text>
+    </g>
+  </g>
+</svg>
