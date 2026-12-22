@@ -9,7 +9,7 @@
 </a>
 </p>
 
-I lead AI research at **zally**, where we turn behavioural data into a continuous identity signal. I'm a hands-on researcher as well as the team lead. Our platform scores about 90 million signals a second and supports more than 100,000 concurrent users.
+I lead AI research at **zally**, where we turn behavioural data into a continuous identity signal. I'm a hands-on researcher as well as the team lead. 
 
 Before that I spent four years at **bp** in data science and AI strategy. I also build browsers, GPU kernels and consumer apps.
 
