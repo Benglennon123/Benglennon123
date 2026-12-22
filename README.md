@@ -15,7 +15,7 @@ Before that I spent four years at **bp** in data science and AI strategy. I also
 
 **[Portfolio](https://benglennon.com)** · **[LinkedIn](https://linkedin.com/in/ben-glennon-0a78ab196)**
 
-### Things I've built
+**Things I've built**
 
 <p align="center">
   <a href="https://github.com/Benglennon123/tandem"><img src="assets/tandem.svg" alt="tandem. A native Mac browser you share with your coding agents. Rust and Chromium." width="420"></a>
