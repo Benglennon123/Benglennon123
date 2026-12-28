@@ -11,7 +11,6 @@
 
 I lead AI research at **zally**, where we turn behavioural data into a continuous identity signal. I'm a hands-on researcher as well as the team lead. 
 
-Before that I spent four years at **bp** in data science and AI strategy. I also build browsers, GPU kernels and consumer apps.
 
 **[Portfolio](https://benglennon.com)** · **[LinkedIn](https://linkedin.com/in/ben-glennon-0a78ab196)**
 
